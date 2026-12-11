@@ -1,0 +1,12 @@
+# AI-authored draft for review in haltakov's fork.
+name: SimplePost
+website_url: https://simplepost.social
+source_code_url: https://github.com/simple-post/core
+description: Preview, schedule, and publish posts across connected social accounts through a web dashboard or HTTP API.
+licenses:
+  - MIT
+platforms:
+  - Nodejs
+tags:
+  - Automation
+depends_3rdparty: true
